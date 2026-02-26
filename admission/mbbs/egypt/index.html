@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/Logo.png">
+    <title>MBBS in Egypt - Study Medicine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+   <style>
+        /* Global Styles */
+        :root {
+            --primary-color: #1a5276;
+            --secondary-color: #f39c12;
+            --background-color: #f5f5f5;
+            --text-color: #333;
+            --light-color: #fff;
+            --dark-color: #222;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--light-color);
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+        
+        .btn:hover {
+            background: #123a54;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-secondary {
+            background: var(--secondary-color);
+        }
+        
+        .btn-secondary:hover {
+            background: #d68910;
+        }
+
+        @media(min-width:380px){
+        .header-btn{
+             display: inline-block;
+            background: var(--primary-color);
+            color: var(--light-color);
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+    }
+@media(max-width:380px){
+        .header-btn{
+             display: inline-block;
+            background: var(--primary-color);
+            color: var(--light-color);
+            padding: 0.4rem 1rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+    }
+
+        .header-btn:hover {
+            background: #123a54;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+        
+        .header-btn {
+            background: var(--secondary-color);
+        }
+        
+        .header-btn:hover {
+            background: #d68910;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        section {
+            padding: 5rem 0;
+        }
+   
+        
+        /* Hero Section */
+        .hero {
+    background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(26, 82, 118, 0.9)), url('./images/alexandria.webp');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: var(--light-color);
+    text-align: center;
+    margin-top: 0;
+    position: relative;
+}
+.hero .logo-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: absolute;
+    top: 1rem;
+    left: 0;
+    padding: 0 2rem;
+}
+
+@media(min-width:380px){
+
+.logo {
+    width: 80px; /* Set a specific width */
+    height: 80px; /* Make height equal to width for a perfect circle */
+    overflow: hidden; /* Hide overflow to maintain the circular shape */
+    border-radius: 50%; /* This makes the container circular */
+}
+}
+
+@media(max-width:380px){
+   .logo {
+    width: 60px; /* Set a specific width */
+    height: 60px; /* Make height equal to width for a perfect circle */
+    overflow: hidden; /* Hide overflow to maintain the circular shape */
+    border-radius: 50%; /* This makes the container circular */
+} 
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This ensures the image covers the area without distortion */
+    display: block;
+}
+
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--light-color);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        /* Features Section */
+        .features {
+            background-color: var(--light-color);
+        }
+        
+        .features-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        
+        .feature-box {
+            background: var(--light-color);
+            padding: 2rem;
+            text-align: center;
+            border-radius: 5px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+      /* Colleges Section */
+.colleges {
+    background-color: var(--background-color);
+    padding: 5rem 0;
+}
+
+.college-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.college-card {
+    background: var(--light-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.college-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.college-img {
+    height: 200px;
+    overflow: hidden;
+}
+
+.college-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.college-card:hover .college-img img {
+    transform: scale(1.1);
+}
+
+.college-card h3 {
+    font-size: 1.2rem;
+    margin: 1rem 0 0.5rem;
+    padding: 0 1rem;
+    color: var(--primary-color);
+}
+
+.college-card .location {
+    color: #666;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.college-card .btn {
+    margin-bottom: 1.5rem;
+    display: inline-block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .college-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .college-grid {
+        grid-template-columns: 1fr;
+    }
+}
+        
+        /* Admission Process Section */
+        .admission {
+            background-color: var(--light-color);
+        }
+        
+        .process-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .process-step {
+            background: var(--background-color);
+            padding: 2rem;
+            border-radius: 10px;
+            position: relative;
+            box-shadow: var(--shadow);
+        }
+        
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: var(--light-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        /* Testimonials Section - Hidden for now but kept for future use */
+        .testimonials {
+            background-color: var(--background-color);
+            display: none; /* Hidden until needed */
+        }
+        
+        .testimonial-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .testimonial-card {
+            background: var(--light-color);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 0;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(0, 0, 0, 0.1);
+            font-family: sans-serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            margin-top: 1rem;
+        }
+        
+        .author-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 1rem;
+            background-color: #ddd;
+        }
+        
+        .author-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 0.2rem;
+        }
+        
+        .author-info p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 0;
+        }
+        
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(to right, var(--primary-color), #2980b9);
+            color: var(--light-color);
+            text-align: center;
+        }
+        
+        .cta h2 {
+            color: var(--light-color);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: var(--light-color);
+            padding: 3rem 0;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .footer-column h3 {
+            color: var(--light-color);
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary-color);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: #bbb;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--light-color);
+            padding-left: 5px;
+        }
+        
+        .footer-contact p {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-contact #socialIcon {
+            margin-right: 1rem;
+            color: var(--secondary-color);
+        }
+        .footer-contact i {
+            color: var(--secondary-color);
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .footer-social a {
+            display: inline-flex;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--light-color);
+            transition: var(--transition);
+        }
+        
+        .footer-social a:hover {
+            /* background-color: var(--secondary-color); */
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+        }
+        
+        /* Popup Form */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .popup-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .popup-container {
+            background-color: var(--light-color);
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            padding: 2rem;
+            position: relative;
+            transform: translateY(-50px);
+            transition: all 0.3s ease;
+        }
+        
+        .popup-overlay.active .popup-container {
+            transform: translateY(0);
+        }
+        
+        .popup-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #999;
+            transition: var(--transition);
+        }
+        
+        .popup-close:hover {
+            color: var(--primary-color);
+        }
+        
+        .popup-form h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        /* Form Success Message */
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .form-success i {
+            font-size: 4rem;
+            color: #2ecc71;
+            margin-bottom: 1rem;
+        }
+        
+        .form-success h3 {
+            margin-bottom: 1rem;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .features-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .college-card {
+                flex-direction: column;
+            }
+            
+            .college-img {
+                flex: 0 0 200px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 3rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .features-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .container {
+                padding: 0 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .college-meta {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+        .whatsapp-button {
+    position: fixed;
+    bottom: 40px;
+    width: 50px;
+    height: 50px;
+    fill: #fff;
+    border-radius: 50%;
+    background-color: #25D366;
+    left: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center !important;
+    align-items: center !important;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    z-index: 2;
+}
+.whatsapp-button svg {
+    width: 36px;
+    height: 36px;
+    margin-top: 0.4rem;
+}
+    </style>
+</head>
+<body>
+ <!-- Hero Section with Logo and Button -->
+<section class="hero" id="home">
+    <div class="container">
+        <!-- Added logo-container to the hero section -->
+        <div class="logo-container">
+            <div class="logo">
+                <img src="./images/logonew.webp" alt="MedIndia Logo">
+            </div>
+            <a href="#" class="btn btn-secondary open-popup header-btn">Consult Now</a>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Study MBBS in Egypt</h1>
+            <p>Begin your journey to become a doctor at Egypt's premier medical institutions. Get world-class education at affordable costs with globally recognized degrees.</p>
+            <div class="hero-btns">
+                <a href="#colleges" class="btn">Explore Colleges</a>
+                <a href="#" class="btn btn-secondary open-popup">Get Free Counseling</a>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="text-center">Why Choose MBBS in Egypt</h2>
+            <p class="text-center">Egypt offers excellent medical education with many advantages for aspiring doctors</p>
+            <div class="features-container">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Global Recognition</h3>
+                    <p>Egypt medical degrees are recognized worldwide including by WHO, MCI, and major international medical councils.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <h3>Affordable Education</h3>
+                    <p>Get quality medical education at a fraction of the cost compared to Western countries without compromising on standards.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>Modern Infrastructure</h3>
+                    <p>Study in state-of-the-art hospitals with advanced equipment and excellent clinical exposure.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Expert Faculty</h3>
+                    <p>Learn from experienced professors who are leaders in their respective medical specializations.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>English Medium</h3>
+                    <p>All medical courses are taught in English, making it easier for international students to adapt.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>Rich Cultural Experience</h3>
+                    <p>Experience vibrant Egypt culture while getting your medical degree in a welcoming environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+ <!-- Colleges Section -->
+<section class="colleges" id="colleges">
+    <div class="container">
+        <h2 class="text-center">Top Medical Colleges in Egypt</h2>
+        <p class="text-center">Discover the finest institutions to pursue your MBBS degree</p>
+        <div class="college-grid">
+            <div class="college-card">
+                <div class="college-img">
+                    <img src="./images/ciaro.webp" alt="Amla Institute">
+                </div>
+                <h3>Ciaro University</h3>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Giza, Egypt</p>
+                <!-- <a href="#" class="btn open-popup">Enquire Now</a> -->
+            </div>
+            
+            <div class="college-card">
+                <div class="college-img">
+                    <img src="./images/nahda.webp" alt="Azeezia Institute">
+                </div>
+                <h3>Nahda, University</h3>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Egypt</p>
+                <!-- <a href="#" class="btn open-popup">Enquire Now</a> -->
+            </div>
+            
+            <div class="college-card">
+                <div class="college-img">
+                    <img src="./images/alexandria.webp" alt="Armed Forces Medical College">
+                </div>
+                <h3>Alexandria, University</h3>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Egypt</p>
+                <!-- <a href="#" class="btn open-popup">Enquire Now</a> -->
+            </div>
+            
+            <div class="college-card">
+                <div class="college-img">
+                    <img src="./images/ain.webp" alt="JIPMER">
+                </div>
+                <h3>AIN SHAMS, University</h3>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Ciaro, Egypt</p>
+                <!-- <a href="#" class="btn open-popup">Enquire Now</a> -->
+            </div>
+            
+        </div>
+        <div class="text-center" style="margin-top: 2rem;">
+            <a href="#" class="btn open-popup">View All Medical Colleges</a>
+        </div>
+    </div>
+</section>
+
+    <!-- Admission Process Section -->
+    <section class="admission" id="admission">
+        <div class="container">
+            <h2 class="text-center">MBBS Admission Process</h2>
+            <p class="text-center">Understanding the steps to secure your seat in a medical college</p>
+            <div class="process-container">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>NEET Qualification</h3>
+                    <p>National Eligibility cum Entrance Test (NEET) is mandatory for all medical aspirants. Prepare well and achieve a good score to increase your college options.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Counselling Registration</h3>
+                    <p>Register for counseling sessions conducted by respective authorities (All Egypt Quota, State Quota, Deemed Universities) after NEET results.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Choice Filling</h3>
+                    <p>Select and prioritize your preferred colleges and courses during the counseling process based on your NEET rank and available seats.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Seat Allotment</h3>
+                    <p>Seats are allotted based on merit, choices filled, and reservation categories. Check your allotment status when results are announced.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3>Fee Payment</h3>
+                    <p>Upon successful allotment, pay the required fees within the stipulated time to confirm your seat in the allocated institution.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h3>Document Verification</h3>
+                    <p>Visit the allotted college for physical verification of documents and complete the admission formalities to secure your seat.</p>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 2rem;">
+                <a href="#" class="btn open-popup">Get Admission Guidance</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Start Your Medical Journey?</h2>
+            <p>Our counselors are here to guide you through every step of the MBBS admission process in Egypt.</p>
+            <a href="#" class="btn btn-secondary open-popup">Consult Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <p>We specialize in helping students secure admissions in top medical colleges across Egypt. Our expert counselors provide personalized guidance for NEET preparation and the complete admission process.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Why MBBS in Egypt</a></li>
+                        <li><a href="#colleges">Top Colleges</a></li>
+                        <li><a href="#admission">Admission Process</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i id="socialIcon" class="fas fa-phone"></i> +91-9419966660</p>
+                    <p><i id="socialIcon" class="fas fa-envelope"></i> info@campusconnectindia.com</p>
+                    <p><i id="socialIcon" class="fas fa-map-marker-alt"></i>SKY City Srinagar, Kashmir</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=61574525271827"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/CampusConnect_7"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/_campusconnectindia/#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/campus-connect-india-b69894356/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Campus Connect. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="whatsapp-button">
+        <a href="https://api.whatsapp.com/send?phone=+91-9419966660&amp;text=Hi,%20I%20Need%20a%20some information.." target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="#ffffff" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path></svg>
+    </a>
+</div>
+   <!-- Popup Form -->
+<div class="popup-overlay">
+    <div class="popup-container">
+        <span class="popup-close">&times;</span>
+        
+        <!-- Form Content -->
+        <div class="popup-form" id="consultForm">
+            <h2>Get Expert Counseling</h2>
+            <form id="counselingForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Your Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Your Email Address" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="interest">Interested In</label>
+                    <select id="interest" required>
+                        <option value="" disabled selected>Select interest</option>
+                        <option value="MBBS Admission">MBBS Admission</option>
+                        <option value="NEET Preparation">NEET Preparation</option>
+                        <option value="College Selection">College Selection</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn btn-secondary">Submit</button>
+            </form>
+        </div>
+        
+        <!-- Success Message -->
+        <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Thank You!</h3>
+            <p>We'll contact you shortly.</p>
+            <button class="btn popup-close-btn">Close</button>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript for Popup Form -->
+<script>
+    // Get DOM elements
+    const openPopupButtons = document.querySelectorAll('.open-popup');
+    const popupOverlay = document.querySelector('.popup-overlay');
+    const popupClose = document.querySelector('.popup-close');
+    const counselingForm = document.getElementById('counselingForm');
+    const formSuccess = document.getElementById('formSuccess');
+    const consultForm = document.getElementById('consultForm');
+    const closeSuccessBtn = document.querySelector('.popup-close-btn');
+    
+    // Open popup
+    openPopupButtons.forEach(button => {
+        button.addEventListener('click', (e) => {
+            e.preventDefault();
+            popupOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+    });
+    
+    // Close popup
+    popupClose.addEventListener('click', () => {
+        popupOverlay.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    });
+    
+    // Close on outside click
+    popupOverlay.addEventListener('click', (e) => {
+        if (e.target === popupOverlay) {
+            popupOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+    });
+    
+    // Form submission
+    counselingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        consultForm.style.display = 'none';
+        formSuccess.style.display = 'block';
+        counselingForm.reset();
+    });
+    
+    // Close on success button click
+    closeSuccessBtn.addEventListener('click', () => {
+        popupOverlay.classList.remove('active');
+        document.body.style.overflow = 'auto';
+        setTimeout(() => {
+            consultForm.style.display = 'block';
+            formSuccess.style.display = 'none';
+        }, 500);
+    });
+</script>
+
+</body>
+</html>
